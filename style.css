@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: palegoldenrod;
+}
+
+#moreInfo {
+  display: none;
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #fff8dc;
+  border-left: 5px solid #ffa500;
+}
+
+button {
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color: #ffa500;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff8c00;
+}
